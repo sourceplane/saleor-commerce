@@ -5,9 +5,8 @@ The Dashboard **Store Readiness** guide links here for the storefront track.
 
 ## 1. Deploy Paper
 
-1. One-click: [Deploy on Vercel](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fsaleor%2Fstorefront&env=NEXT_PUBLIC_SALEOR_API_URL%2CNEXT_PUBLIC_DEFAULT_CHANNEL%2CNEXT_PUBLIC_DEFAULT_LOCALE%2CNEXT_PUBLIC_STOREFRONT_LOCALES&project-name=my-saleor-storefront&repository-name=my-saleor-storefront)
-2. Or clone: `git clone https://github.com/saleor/storefront.git`
-3. Optional local: `pnpm install` → copy `.env.example` → `pnpm dev`
+1. Clone: `git clone https://github.com/saleor/storefront.git`
+2. Optional local: `pnpm install` → copy `.env.example` → `pnpm dev`
 
 Paper uses Saleor Models for marketing copy by default (`CONTENT_PROVIDER` defaults to `saleor`). Set `CONTENT_PROVIDER=code` only if you want code defaults without Models.
 

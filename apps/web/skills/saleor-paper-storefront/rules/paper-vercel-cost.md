@@ -7,8 +7,8 @@ description: "Vercel billing model and Paper's cost invariants: why edge request
 
 Paper's mission includes running big e-commerce **cheaply**. On Vercel, caching decisions, invalidation scope, and client-side refresh behavior _are_ billing decisions. This rule holds the billing model, the invariants the codebase enforces, and the playbook for scaling further.
 
-> Prices below are the shape of the bill, not gospel — verify current rates at
-> [vercel.com/pricing](https://vercel.com/pricing) and the per-region tables
+> Prices below are the shape of the bill, not gospel — verify current rates on
+> the host's own pricing page and the per-region tables
 > (`iad1` is cheapest; EU/APAC delivery and compute cost more).
 
 ---

@@ -22,10 +22,7 @@ you likely do not need to configure anything.
 
 As well as Vercel-specific sources:
 
-- [`VERCEL_PROJECT_PRODUCTION_URL`]
-- [`VERCEL_BRANCH_URL`]
-- [`VERCEL_URL`]
+- `VERCEL_PROJECT_PRODUCTION_URL`
+- `VERCEL_BRANCH_URL`
+- `VERCEL_URL`
 
-[`VERCEL_PROJECT_PRODUCTION_URL`]: https://vercel.com/docs/environment-variables/system-environment-variables#VERCEL_PROJECT_PRODUCTION_URL
-[`VERCEL_BRANCH_URL`]: https://vercel.com/docs/environment-variables/system-environment-variables#VERCEL_BRANCH_URL
-[`VERCEL_URL`]: https://vercel.com/docs/environment-variables/system-environment-variables#VERCEL_URL
