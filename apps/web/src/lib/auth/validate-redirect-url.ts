@@ -16,7 +16,7 @@ function configuredOrigins(): string[] {
 	];
 
 	// Add VERCEL_URL if set - but prepend https protocol as it's not included
-	// by default (https://vercel.com/docs/environment-variables/system-environment-variables#VERCEL_URL)
+	// by default
 	if (process.env?.VERCEL_URL) {
 		configuredValues.push(`https://${process.env.VERCEL_URL}`);
 	}

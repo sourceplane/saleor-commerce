@@ -85,7 +85,6 @@ const config = {
 	cacheLife: paperCacheLifeProfiles,
 
 	// Optimize barrel file imports for better bundle size and cold start performance
-	// See: https://vercel.com/blog/how-we-optimized-package-imports-in-next-js
 	experimental: {
 		useCache: true,
 		optimizePackageImports: ["lucide-react", "lodash-es"],
